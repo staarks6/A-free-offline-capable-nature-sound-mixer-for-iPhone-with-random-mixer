@@ -1,0 +1,110 @@
+[
+  {
+    "filename": "engine.js",
+    "title": "Pure sine tone",
+    "category": "Generated audio",
+    "creator": "Resonance",
+    "source": "./engine.js",
+    "license": "CC0 1.0",
+    "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modifications": "Original synthesis",
+    "verification": "Implemented locally",
+    "generated": true
+  },
+  {
+    "filename": "engine.js",
+    "title": "Om-inspired harmonic drone",
+    "category": "Generated audio",
+    "creator": "Resonance",
+    "source": "./engine.js",
+    "license": "CC0 1.0",
+    "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modifications": "Original synthesis",
+    "verification": "Implemented locally",
+    "generated": true
+  },
+  {
+    "filename": "engine.js",
+    "title": "Binaural pair",
+    "category": "Generated audio",
+    "creator": "Resonance",
+    "source": "./engine.js",
+    "license": "CC0 1.0",
+    "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modifications": "Original synthesis",
+    "verification": "Implemented locally",
+    "generated": true
+  },
+  {
+    "filename": "engine.js",
+    "title": "Amplitude-modulated tone",
+    "category": "Generated audio",
+    "creator": "Resonance",
+    "source": "./engine.js",
+    "license": "CC0 1.0",
+    "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modifications": "Original synthesis",
+    "verification": "Implemented locally",
+    "generated": true
+  },
+  {
+    "filename": "engine.js",
+    "title": "White noise",
+    "category": "Generated audio",
+    "creator": "Resonance",
+    "source": "./engine.js",
+    "license": "CC0 1.0",
+    "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modifications": "Original synthesis",
+    "verification": "Implemented locally",
+    "generated": true
+  },
+  {
+    "filename": "engine.js",
+    "title": "Pink noise",
+    "category": "Generated audio",
+    "creator": "Resonance",
+    "source": "./engine.js",
+    "license": "CC0 1.0",
+    "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modifications": "Original synthesis",
+    "verification": "Implemented locally",
+    "generated": true
+  },
+  {
+    "filename": "engine.js",
+    "title": "Brown noise",
+    "category": "Generated audio",
+    "creator": "Resonance",
+    "source": "./engine.js",
+    "license": "CC0 1.0",
+    "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modifications": "Original synthesis",
+    "verification": "Implemented locally",
+    "generated": true
+  },
+  {
+    "filename": "icon-192.png",
+    "title": "Waveform emblem",
+    "category": "App icon",
+    "creator": "Resonance",
+    "source": "Original artwork for this application",
+    "license": "CC0 1.0",
+    "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modifications": "Rasterized in two sizes",
+    "verification": "Created for this release",
+    "generated": true
+  },
+  {
+    "filename": "icon-512.png",
+    "title": "Waveform emblem",
+    "category": "App icon",
+    "creator": "Resonance",
+    "source": "Original artwork for this application",
+    "license": "CC0 1.0",
+    "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modifications": "Rasterized in two sizes",
+    "verification": "Created for this release",
+    "generated": true
+  }
+]

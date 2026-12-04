@@ -1,0 +1,5 @@
+# Version history
+
+## 0.1.0 — December 4, 2026
+
+First portable foundation edition for master brief 1.0. Six-channel local mixer with per-channel random timing, timers, fades and recorded or generated sources. Includes nine scene presets, saved personal mixes, ten photographs, searchable educational entries, offline caching, a timed bedside screen and a finite HTML-media background track experiment.

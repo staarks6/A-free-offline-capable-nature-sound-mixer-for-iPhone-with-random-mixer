@@ -1,0 +1,652 @@
+[
+  {
+    "title": "From vibration to pitch",
+    "text": "A reed moves back and forth. It compresses and releases nearby air, and a traveling pressure wave reaches your ear. Water and solids can carry mechanical vibrations too. The speed depends on the material. Frequency counts repeated cycles per second. One hertz is one cycle per second. Wavelength is the distance a wave travels in one cycle, so wavelength equals speed divided by frequency.\nPitch is how high or low a sound seems. Increasing amplitude makes larger pressure swings. Perceived loudness also depends on frequency and the listener. Decibels express a logarithmic ratio to a reference. Slider percentages describe a gain setting. Headphones, amplifier, fit and hardware volume determine the level at your ear.",
+    "kind": "Acoustics",
+    "sources": [
+      {
+        "author": "OpenStax, Physics, chapter 14",
+        "date": "2020",
+        "url": "https://openstax.org/books/physics/pages/14-4-sound-interference-and-resonance"
+      },
+      {
+        "author": "World Health Organization, Safe listening",
+        "date": "online edition",
+        "url": "https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening/"
+      }
+    ],
+    "verification": "Source text or source listing checked. Evidence class applies to the summary.",
+    "demo": "tone/412"
+  },
+  {
+    "title": "Harmonics, octaves and interference",
+    "text": "Double a fundamental frequency and you move up an octave. A fifth corresponds to a 3:2 frequency ratio in just intonation. Integer multiples of a fundamental are harmonics. Overtones are components above the fundamental, and some instruments have overtones outside the harmonic series. Hear the drone add upper partials to a single pitch.\nTwo waves can reinforce or partially cancel each other according to phase. Reflections can form standing waves with quiet nodes and strongly moving regions. A resonant system responds particularly strongly near one of its natural frequencies.",
+    "kind": "Acoustics",
+    "sources": [
+      {
+        "author": "OpenStax, Physics, chapter 14",
+        "date": "2020",
+        "url": "https://openstax.org/books/physics/pages/14-4-sound-interference-and-resonance"
+      }
+    ],
+    "verification": "Source text or source listing checked. Evidence class applies to the summary.",
+    "demo": "drone/136.1"
+  },
+  {
+    "title": "What your two ears receive",
+    "text": "With stereo headphones, listen for a beat when the left ear receives 100 Hz and the right receives 104 Hz. The difference is four cycles per second. Mix both tones in the same channel and their interference makes a physical amplitude beat. An amplitude-modulated tone changes the strength of one carrier directly. Isochronic pulses switch or gate a sound at regular intervals. The pulse demonstration here has a smooth envelope.",
+    "kind": "Acoustics and perception",
+    "sources": [
+      {
+        "author": "Ingendoh, Posny & Heine, PLOS ONE",
+        "date": "2023",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37205669/"
+      },
+      {
+        "author": "OpenStax, Physics, chapter 14",
+        "date": "2020",
+        "url": "https://openstax.org/books/physics/pages/14-4-sound-interference-and-resonance"
+      }
+    ],
+    "verification": "Source text or source listing checked. Evidence class applies to the summary.",
+    "demo": "binaural/100/4"
+  },
+  {
+    "title": "Hearing range and low-frequency pulses",
+    "text": "An often-used approximate hearing range is 20 to 20,000 Hz. Age, hearing sensitivity and sound level matter. Infrasound lies below the usual low end. Ultrasound lies above the high end. Small speakers may reproduce very little bass. Raising volume to chase an inaudible tone can make other sounds unexpectedly loud. The low-rate examples here vary an audible carrier.",
+    "kind": "Acoustics",
+    "sources": [
+      {
+        "author": "OpenStax, Physics, chapter 14",
+        "date": "2020",
+        "url": "https://openstax.org/books/physics/pages/14-4-sound-interference-and-resonance"
+      },
+      {
+        "author": "World Health Organization, Safe listening",
+        "date": "online edition",
+        "url": "https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening/"
+      }
+    ],
+    "verification": "Source text or source listing checked. Evidence class applies to the summary.",
+    "demo": "pulse/160/7.83"
+  },
+  {
+    "title": "Schumann resonance",
+    "text": "Lightning excites electromagnetic modes in the space bounded by the ground and the lower ionosphere. The lowest peak is near 7.8 Hz and higher peaks occur near 14 and 20 Hz. Conditions shift the peaks. Some listeners use the first number as a meditation rhythm. This player varies an audible tone’s amplitude at 7.83 cycles per second. The electromagnetic field measured by observatories and the pressure wave from your speaker are different phenomena.",
+    "kind": "Environmental physics and interpretation",
+    "sources": [
+      {
+        "author": "Global Climate Observing System, Lightning for Climate",
+        "date": "2019",
+        "url": "https://gcos.wmo.int/sites/default/files/2019-06/gcos_227_en_small.pdf"
+      }
+    ],
+    "verification": "Source text or source listing checked. Evidence class applies to the summary.",
+    "demo": "pulse/160/7.83"
+  },
+  {
+    "title": "Brain rhythms and entrainment",
+    "text": "Delta activity (roughly 0.5–4 Hz) is prominent in deep sleep. Theta (about 4–8 Hz) appears in drowsiness and other contexts. Alpha (about 8–13 Hz) often appears during relaxed, eyes-closed wakefulness. Beta (about 13–30 Hz) and gamma (above about 30 Hz) cover faster activity. Boundaries vary by convention. An EEG measures electrical activity. Its pattern changes with task, location and time.\nA systematic review found inconsistent support for EEG entrainment with binaural beats. Feeling relaxed is a meaningful observation. Establishing that a beat caused a particular brain rhythm requires measurements.",
+    "kind": "Clinical conventions and systematic review",
+    "sources": [
+      {
+        "author": "StatPearls, Normal EEG Waveforms",
+        "date": "online edition",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK539805/"
+      },
+      {
+        "author": "Ingendoh, Posny & Heine, PLOS ONE",
+        "date": "2023",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37205669/"
+      }
+    ],
+    "verification": "Source text or source listing checked. Evidence class applies to the summary.",
+    "demo": "pulse/180/10"
+  },
+  {
+    "title": "Before pitch had a number",
+    "text": "A player can hear a string ring in sympathy, shorten a string by half to find an octave, or hear a chamber prolong a chant. These observations require no clock. Bone flutes from Hohle Fels document sophisticated instrument making. The artifact alone cannot specify a ceremonial pitch or the intentions of every player. The mathematics of string length explains why ratios could be taught long before cycles per second were practical to measure.",
+    "kind": "Archaeology and musical ratios",
+    "sources": [
+      {
+        "author": "Conard, Malina & Münzel, Nature",
+        "date": "2009",
+        "url": "https://doi.org/10.1038/nature08169"
+      },
+      {
+        "author": "OpenStax, Physics, chapter 14",
+        "date": "2020",
+        "url": "https://openstax.org/books/physics/pages/14-4-sound-interference-and-resonance"
+      }
+    ],
+    "verification": "Source text or source listing checked. Evidence class applies to the summary."
+  },
+  {
+    "title": "A short timeline of measurement",
+    "text": "1636 — Marin Mersenne described vibrating strings and the relationships among length, tension and pitch.\n1701 — Joseph Sauveur developed methods for a fixed reference sound and investigated nodes in vibrating strings.\n1711 — The tuning fork, generally credited to John Shore, made a reference pitch portable.\n1787 — Ernst Chladni published his investigations of plate vibration. Sand collects along relatively still lines when a plate is driven in a mode. Changing the plate shape, the support or the point of excitation changes the pattern.\nToday the hertz, named for Heinrich Hertz, measures periodic phenomena from sound to radio. A water surface and a metal plate can make different patterns at the same driving frequency.",
+    "kind": "Documented history",
+    "sources": [
+      {
+        "author": "University of Rochester, historical study of Sauveur",
+        "date": "repository edition",
+        "url": "https://urresearch.rochester.edu/fileDownloadForInstitutionalItem.action?itemFileId=152300&itemId=29628"
+      },
+      {
+        "author": "Smithsonian, Tuning Forks",
+        "date": "collection",
+        "url": "https://americanhistory.si.edu/acoustics/tuning-forks"
+      },
+      {
+        "author": "Smithsonian, Chladni Plates",
+        "date": "collection",
+        "url": "https://amhistory.si.edu/science/chladni.htm"
+      }
+    ],
+    "verification": "Source text or source listing checked. Evidence class applies to the summary."
+  },
+  {
+    "title": "The pitch of an orchestra",
+    "text": "A reference pitch identifies one note from which players tune. Historical ensembles used different local pitches. A nineteenth-century debate in Nature records competing proposals of A=432 and the French A=435. Verdi’s 1884 letter supported lowering high orchestral pitch and expressed willingness to accept 432. ISO 16 specifies A=440. Changing a reference shifts every note in a passage by the same ratio while preserving intervals.\nSome listeners describe 432 as gentler or 440 as tense. A small crossover experiment compared music at the two tunings. Results from a particular musical session cannot establish inherent harm from 440 Hz or a historical intention to manipulate listeners.",
+    "kind": "Historical sources and preliminary research",
+    "sources": [
+      {
+        "author": "Nature, Standard Pitch",
+        "date": "1885",
+        "url": "https://www.nature.com/articles/032009a0"
+      },
+      {
+        "author": "Verdi letter, translated in Executive Intelligence Review",
+        "date": "1884 / 1989",
+        "url": "https://larouchepub.com/eiw/public/1989/eirv16n09-19890224/eirv16n09-19890224_026-giuseppe_verdi_a432_only_scienti.pdf"
+      },
+      {
+        "author": "ISO 16, Standard musical pitch",
+        "date": "1975",
+        "url": "https://www.iso.org/standard/3601.html"
+      },
+      {
+        "author": "Calamassi & Pomponi, Explore",
+        "date": "2019",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31031095/"
+      }
+    ],
+    "verification": "Source text or source listing checked. Evidence class applies to the summary.",
+    "demo": "tone/432"
+  },
+  {
+    "title": "Modern Solfeggio traditions",
+    "text": "Medieval solmization used sung syllables to teach relationships between notes. The modern numerical series associates particular frequencies with emotional or spiritual themes. Practitioners connect its revival with Joseph Puleo and Leonard Horowitz. Their numerological interpretation and devotional use are modern history. A dated chant source and evidence for its absolute pitch would be needed to assign an exact hertz value to a medieval performance.",
+    "kind": "Modern practitioner tradition",
+    "sources": [
+      {
+        "author": "Talk About Light, practitioner course, Solfeggio Frequencies",
+        "date": "undated",
+        "url": "https://www.talkaboutlight.com/wp-content/uploads/securepdfs/2022/03/Solfeggio-Frequencies_SG1.pdf"
+      },
+      {
+        "author": "Nightjar Sounds, overview of the historical claims",
+        "date": "online edition",
+        "url": "https://nightjarsounds.com/frequencies/solfeggio-frequencies/"
+      }
+    ],
+    "verification": "Source text or source listing checked. Evidence class applies to the summary."
+  },
+  {
+    "title": "Art Bell • Robert Monroe, 1994",
+    "text": "In the July 17 interview, Monroe recounts an experience of bodily vibration and a floating viewpoint at about 5–8 minutes. At 29:24 he discusses Focus 10. Around 30:26 the archived transcript gives a specific example: 100 Hz in one ear and 104 Hz in the other. This demonstration reproduces that frequency difference. Monroe’s account of leaving his body is first-person testimony. His full Hemi-Sync programs use more material than a two-tone demonstration.",
+    "kind": "Archived transcript and personal testimony",
+    "sources": [
+      {
+        "author": "Robert Monroe with Art Bell, archived interview transcript",
+        "date": "July 17, 1994",
+        "url": "https://artbellarchive.org/episode/july-17-1994-obes-robert-monroe?t=1826",
+        "timestamp": "29:24–30:50"
+      },
+      {
+        "author": "Robert Monroe, Introduction to Focus 10, Hemi-Sync program description",
+        "date": "undated",
+        "url": "https://hemi-sync.com/product/introduction-focus-10-mp3/"
+      },
+      {
+        "author": "Ingendoh, Posny & Heine, PLOS ONE",
+        "date": "2023",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37205669/"
+      }
+    ],
+    "verification": "Source text or source listing checked. Evidence class applies to the summary.",
+    "demo": "binaural/100/4"
+  },
+  {
+    "title": "Art Bell • The pyramid interviews, 1997",
+    "text": "On September 22 Boris Said discussed acoustic work in the Great Pyramid. The archive summary attributes to him a report of vibrations below 9 Hz and an F-sharp relationship after octave shifts. On November 11 Said appeared with sound engineer Tom Danley to discuss the chamber and sarcophagus. A room resonance can be tested by specifying the excitation, microphone position, room conditions and spectral data. The function of a historical building is a separate historical question.\nThese two entries rely on archive descriptions. Exact timestamps, flute tuning, raw chamber measurements and references to 432, 440 or 528 Hz remain open research questions for these programs.",
+    "kind": "Archive listings and attributed interpretations",
+    "sources": [
+      {
+        "author": "Boris Said with Art Bell",
+        "date": "September 22, 1997",
+        "url": "https://artbellarchive.org/episode/september-22-1997-egyptian-pyramids-boris-said"
+      },
+      {
+        "author": "Boris Said & Tom Danley with Art Bell",
+        "date": "November 11, 1997",
+        "url": "https://artbellarchive.org/episode/november-11-1997-egypt-and-archaeology-boris-said-and-tom-danley"
+      }
+    ],
+    "verification": "Source text or source listing checked. Evidence class applies to the summary."
+  },
+  {
+    "title": "Floating, dreams and unexpected sensations",
+    "text": "Listeners describe tingling, bodily vibrations, emotional shifts, sleepiness, alertness, vivid dreams and a changed sense of time. Around sleep onset, hypnagogic imagery can include short scenes, sounds or a sense of movement. Monroe described his own experiences in spiritual terms. The observation and its interpretation can be recorded separately. A listening note might include the sound, level, time of day, sleepiness and whether it recurred in silence.\nStop if listening is uncomfortable. Persistent dizziness, headaches, ringing or distress deserve medical advice. Uncomfortable symptoms carry no requirement to persevere.",
+    "kind": "Sleep medicine and personal testimony",
+    "sources": [
+      {
+        "author": "Cleveland Clinic, Hypnagogic Hallucinations",
+        "date": "online edition",
+        "url": "https://my.clevelandclinic.org/health/articles/23234-hypnagogic-hallucinations"
+      },
+      {
+        "author": "Robert Monroe with Art Bell, archived interview transcript",
+        "date": "July 17, 1994",
+        "url": "https://artbellarchive.org/episode/july-17-1994-obes-robert-monroe?t=1826",
+        "timestamp": "29:24–30:50"
+      },
+      {
+        "author": "World Health Organization, Safe listening",
+        "date": "online edition",
+        "url": "https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening/"
+      }
+    ],
+    "verification": "Source text or source listing checked. Evidence class applies to the summary."
+  },
+  {
+    "title": "Listening time and bedside use",
+    "text": "Akimoto and colleagues used five-minute music exposures. Calamassi and Pomponi compared longer music sessions. Monroe’s commercial Focus 10 introduction is listed at 37 minutes. These are a study protocol and a practitioner’s program design. Neither establishes an optimal duration for a pure frequency. The 5, 10, 15, 20, 30 and 60 minute timer choices are conveniences. A tone can fade out while quiet nature sounds continue.\nStart with a comfortable low level. Give your ears quiet breaks, especially with headphones. For overnight listening consider a quiet speaker and a timer. Avoid deeply relaxing sessions when driving or operating machinery. If rhythmic stimulation has previously triggered symptoms or you have a relevant neurological condition, ask your clinician about individual precautions.",
+    "kind": "Listening guidance and attributed durations",
+    "sources": [
+      {
+        "author": "World Health Organization, Safe listening",
+        "date": "online edition",
+        "url": "https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening/"
+      },
+      {
+        "author": "Akimoto and colleagues, Health",
+        "date": "2018",
+        "url": "https://file.scirp.org/Html/2-8204397_87146.htm"
+      },
+      {
+        "author": "Calamassi & Pomponi, Explore",
+        "date": "2019",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31031095/"
+      },
+      {
+        "author": "Robert Monroe, Introduction to Focus 10, Hemi-Sync program description",
+        "date": "undated",
+        "url": "https://hemi-sync.com/product/introduction-focus-10-mp3/"
+      }
+    ],
+    "verification": "Source text or source listing checked. Evidence class applies to the summary."
+  },
+  {
+    "title": "Hum, discomfort and the 19 Hz story",
+    "text": "Tandy and Lawrence described a workplace with a roughly 19 Hz standing wave and proposed that it contributed to unsettling sensory experiences. It was a case hypothesis. Ordinary 50 or 60 Hz electrical equipment can also produce audible hum and harmonics. The sound level, duration, vibration transmitted through a structure and individual sensitivity all matter. A number alone cannot predict discomfort.",
+    "kind": "Case report and practical guidance",
+    "sources": [
+      {
+        "author": "Vic Tandy & Tony Lawrence, The Ghost in the Machine",
+        "date": "1998",
+        "url": "https://arpast.org/newsevents/articles/article59.pdf"
+      },
+      {
+        "author": "World Health Organization, Safe listening",
+        "date": "online edition",
+        "url": "https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening/"
+      }
+    ],
+    "verification": "Source text or source listing checked. Evidence class applies to the summary."
+  },
+  {
+    "title": "0.5–4 Hz • slow rhythms",
+    "text": "This interval spans widely used delta-band boundaries. The demo pulses a 160 Hz carrier once a second. Use the difference or pulse field to explore other rates.",
+    "kind": "EEG conventions",
+    "sources": [
+      {
+        "author": "StatPearls, Normal EEG Waveforms",
+        "date": "online edition",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK539805/"
+      }
+    ],
+    "verification": "Source text or source listing checked. Evidence class applies to the summary.",
+    "demo": "pulse/160/1"
+  },
+  {
+    "title": "4 Hz",
+    "text": "The difference between 100 and 104 Hz in the stereo demonstration. One cycle takes about 250.00 milliseconds.",
+    "kind": "Frequency guide · listening demonstration",
+    "sources": [
+      {
+        "author": "Robert Monroe with Art Bell, archived interview transcript",
+        "date": "July 17, 1994",
+        "url": "https://artbellarchive.org/episode/july-17-1994-obes-robert-monroe?t=1826",
+        "timestamp": "29:24–30:50"
+      },
+      {
+        "author": "Ingendoh, Posny & Heine, PLOS ONE",
+        "date": "2023",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37205669/"
+      }
+    ],
+    "verification": "Source text or source listing checked. Evidence class applies to the summary.",
+    "demo": "pulse/160/4"
+  },
+  {
+    "title": "7.83 Hz",
+    "text": "Often used as the nominal fundamental of Schumann resonance. Here it describes a pulse rate. One cycle takes about 127.71 milliseconds.",
+    "kind": "Frequency guide · listening demonstration",
+    "sources": [
+      {
+        "author": "Global Climate Observing System, Lightning for Climate",
+        "date": "2019",
+        "url": "https://gcos.wmo.int/sites/default/files/2019-06/gcos_227_en_small.pdf"
+      }
+    ],
+    "verification": "Source text or source listing checked. Evidence class applies to the summary.",
+    "demo": "pulse/160/7.83"
+  },
+  {
+    "title": "10 Hz",
+    "text": "Falls in the conventional EEG alpha band. A pulsing carrier illustrates this rate. One cycle takes about 100.00 milliseconds.",
+    "kind": "Frequency guide · listening demonstration",
+    "sources": [
+      {
+        "author": "StatPearls, Normal EEG Waveforms",
+        "date": "online edition",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK539805/"
+      }
+    ],
+    "verification": "Source text or source listing checked. Evidence class applies to the summary.",
+    "demo": "pulse/160/10"
+  },
+  {
+    "title": "40 Hz",
+    "text": "An audible bass pitch and a rate within the EEG gamma range. These are different uses of the same unit. One cycle takes about 25.00 milliseconds.",
+    "kind": "Frequency guide · listening demonstration",
+    "sources": [
+      {
+        "author": "StatPearls, Normal EEG Waveforms",
+        "date": "online edition",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK539805/"
+      }
+    ],
+    "verification": "Source text or source listing checked. Evidence class applies to the summary.",
+    "demo": "tone/40"
+  },
+  {
+    "title": "100 Hz",
+    "text": "The lower carrier in Monroe’s spoken example. One cycle takes about 10.00 milliseconds.",
+    "kind": "Frequency guide · listening demonstration",
+    "sources": [
+      {
+        "author": "Robert Monroe with Art Bell, archived interview transcript",
+        "date": "July 17, 1994",
+        "url": "https://artbellarchive.org/episode/july-17-1994-obes-robert-monroe?t=1826",
+        "timestamp": "29:24–30:50"
+      }
+    ],
+    "verification": "Source text or source listing checked. Evidence class applies to the summary.",
+    "demo": "tone/100"
+  },
+  {
+    "title": "104 Hz",
+    "text": "The higher carrier in the 100/104 Hz demonstration. One cycle takes about 9.62 milliseconds.",
+    "kind": "Frequency guide · listening demonstration",
+    "sources": [
+      {
+        "author": "Robert Monroe with Art Bell, archived interview transcript",
+        "date": "July 17, 1994",
+        "url": "https://artbellarchive.org/episode/july-17-1994-obes-robert-monroe?t=1826",
+        "timestamp": "29:24–30:50"
+      }
+    ],
+    "verification": "Source text or source listing checked. Evidence class applies to the summary.",
+    "demo": "tone/104"
+  },
+  {
+    "title": "108 Hz",
+    "text": "A low audible pitch. The octave above is 216 Hz. This edition has no verified frequency-specific listening schedule. One cycle takes about 9.26 milliseconds.",
+    "kind": "Frequency guide · listening demonstration",
+    "sources": [
+      {
+        "author": "OpenStax, Physics, chapter 14",
+        "date": "2020",
+        "url": "https://openstax.org/books/physics/pages/14-4-sound-interference-and-resonance"
+      }
+    ],
+    "verification": "Source text or source listing checked. Evidence class applies to the summary.",
+    "demo": "tone/108"
+  },
+  {
+    "title": "136.1 Hz",
+    "text": "Hans Cousto assigns this pitch to the year by shifting a very slow cyclic rate upward by octaves. That calculation underlies a modern tuning practice. One cycle takes about 7.35 milliseconds.",
+    "kind": "Frequency guide · listening demonstration",
+    "sources": [
+      {
+        "author": "Hans Cousto, The Cosmic Octave Tuning Forks",
+        "date": "online edition",
+        "url": "https://planetware.de/octave/The_CoOc_Tuning.pdf"
+      }
+    ],
+    "verification": "Source text or source listing checked. Evidence class applies to the summary.",
+    "demo": "tone/136.1"
+  },
+  {
+    "title": "174 Hz",
+    "text": "One of the nine values in the modern Solfeggio tradition. Practitioners assign spiritual or emotional meanings to this sequence. One cycle takes about 5.75 milliseconds.",
+    "kind": "Frequency guide · modern practitioner tradition",
+    "sources": [
+      {
+        "author": "Talk About Light, practitioner course, Solfeggio Frequencies",
+        "date": "undated",
+        "url": "https://www.talkaboutlight.com/wp-content/uploads/securepdfs/2022/03/Solfeggio-Frequencies_SG1.pdf"
+      }
+    ],
+    "verification": "Source text or source listing checked. Evidence class applies to the summary.",
+    "demo": "tone/174"
+  },
+  {
+    "title": "285 Hz",
+    "text": "One of the nine values in the modern Solfeggio tradition. Practitioners assign spiritual or emotional meanings to this sequence. One cycle takes about 3.51 milliseconds.",
+    "kind": "Frequency guide · modern practitioner tradition",
+    "sources": [
+      {
+        "author": "Talk About Light, practitioner course, Solfeggio Frequencies",
+        "date": "undated",
+        "url": "https://www.talkaboutlight.com/wp-content/uploads/securepdfs/2022/03/Solfeggio-Frequencies_SG1.pdf"
+      }
+    ],
+    "verification": "Source text or source listing checked. Evidence class applies to the summary.",
+    "demo": "tone/285"
+  },
+  {
+    "title": "396 Hz",
+    "text": "One of the nine values in the modern Solfeggio tradition. Practitioners assign spiritual or emotional meanings to this sequence. A practitioner teaching sheet connects this one with release from guilt and fear. One cycle takes about 2.53 milliseconds.",
+    "kind": "Frequency guide · modern practitioner tradition",
+    "sources": [
+      {
+        "author": "Talk About Light, practitioner course, Solfeggio Frequencies",
+        "date": "undated",
+        "url": "https://www.talkaboutlight.com/wp-content/uploads/securepdfs/2022/03/Solfeggio-Frequencies_SG1.pdf"
+      }
+    ],
+    "verification": "Source text or source listing checked. Evidence class applies to the summary.",
+    "demo": "tone/396"
+  },
+  {
+    "title": "412 Hz",
+    "text": "A selectable pitch in its own right and the default carrier in this mixer. Try adding it quietly beneath a lake or cricket recording. One cycle takes about 2.43 milliseconds.",
+    "kind": "Frequency guide · listening demonstration",
+    "sources": [
+      {
+        "author": "OpenStax, Physics, chapter 14",
+        "date": "2020",
+        "url": "https://openstax.org/books/physics/pages/14-4-sound-interference-and-resonance"
+      }
+    ],
+    "verification": "Source text or source listing checked. Evidence class applies to the summary.",
+    "demo": "tone/412"
+  },
+  {
+    "title": "417 Hz",
+    "text": "One of the nine values in the modern Solfeggio tradition. Practitioners assign spiritual or emotional meanings to this sequence. One cycle takes about 2.40 milliseconds.",
+    "kind": "Frequency guide · modern practitioner tradition",
+    "sources": [
+      {
+        "author": "Talk About Light, practitioner course, Solfeggio Frequencies",
+        "date": "undated",
+        "url": "https://www.talkaboutlight.com/wp-content/uploads/securepdfs/2022/03/Solfeggio-Frequencies_SG1.pdf"
+      }
+    ],
+    "verification": "Source text or source listing checked. Evidence class applies to the summary.",
+    "demo": "tone/417"
+  },
+  {
+    "title": "432 Hz",
+    "text": "An alternative A reference. Compare the same generator at 440 Hz while keeping the level fixed. One cycle takes about 2.31 milliseconds.",
+    "kind": "Frequency guide · listening demonstration",
+    "sources": [
+      {
+        "author": "Calamassi & Pomponi, Explore",
+        "date": "2019",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31031095/"
+      },
+      {
+        "author": "Nature, Standard Pitch",
+        "date": "1885",
+        "url": "https://www.nature.com/articles/032009a0"
+      }
+    ],
+    "verification": "Source text or source listing checked. Evidence class applies to the summary.",
+    "demo": "tone/432"
+  },
+  {
+    "title": "435 Hz",
+    "text": "The historical French reference pitch appears in nineteenth-century discussions of standardizing orchestras. One cycle takes about 2.30 milliseconds.",
+    "kind": "Frequency guide · listening demonstration",
+    "sources": [
+      {
+        "author": "Nature, Standard Pitch",
+        "date": "1885",
+        "url": "https://www.nature.com/articles/032009a0"
+      }
+    ],
+    "verification": "Source text or source listing checked. Evidence class applies to the summary.",
+    "demo": "tone/435"
+  },
+  {
+    "title": "440 Hz",
+    "text": "ISO’s reference pitch for A. Music tuned to this standard contains many changing frequencies. One cycle takes about 2.27 milliseconds.",
+    "kind": "Frequency guide · listening demonstration",
+    "sources": [
+      {
+        "author": "ISO 16, Standard musical pitch",
+        "date": "1975",
+        "url": "https://www.iso.org/standard/3601.html"
+      }
+    ],
+    "verification": "Source text or source listing checked. Evidence class applies to the summary.",
+    "demo": "tone/440"
+  },
+  {
+    "title": "528 Hz",
+    "text": "One of the nine values in the modern Solfeggio tradition. Practitioners assign spiritual or emotional meanings to this sequence. A small study of music compared brief listening conditions and measured stress-related outcomes. It cannot establish a DNA-repair effect of a pure tone. One cycle takes about 1.89 milliseconds.",
+    "kind": "Frequency guide · modern practitioner tradition",
+    "sources": [
+      {
+        "author": "Talk About Light, practitioner course, Solfeggio Frequencies",
+        "date": "undated",
+        "url": "https://www.talkaboutlight.com/wp-content/uploads/securepdfs/2022/03/Solfeggio-Frequencies_SG1.pdf"
+      },
+      {
+        "author": "Akimoto and colleagues, Health",
+        "date": "2018",
+        "url": "https://file.scirp.org/Html/2-8204397_87146.htm"
+      }
+    ],
+    "verification": "Source text or source listing checked. Evidence class applies to the summary.",
+    "demo": "tone/528"
+  },
+  {
+    "title": "639 Hz",
+    "text": "One of the nine values in the modern Solfeggio tradition. Practitioners assign spiritual or emotional meanings to this sequence. One cycle takes about 1.56 milliseconds.",
+    "kind": "Frequency guide · modern practitioner tradition",
+    "sources": [
+      {
+        "author": "Talk About Light, practitioner course, Solfeggio Frequencies",
+        "date": "undated",
+        "url": "https://www.talkaboutlight.com/wp-content/uploads/securepdfs/2022/03/Solfeggio-Frequencies_SG1.pdf"
+      }
+    ],
+    "verification": "Source text or source listing checked. Evidence class applies to the summary.",
+    "demo": "tone/639"
+  },
+  {
+    "title": "741 Hz",
+    "text": "One of the nine values in the modern Solfeggio tradition. Practitioners assign spiritual or emotional meanings to this sequence. One cycle takes about 1.35 milliseconds.",
+    "kind": "Frequency guide · modern practitioner tradition",
+    "sources": [
+      {
+        "author": "Talk About Light, practitioner course, Solfeggio Frequencies",
+        "date": "undated",
+        "url": "https://www.talkaboutlight.com/wp-content/uploads/securepdfs/2022/03/Solfeggio-Frequencies_SG1.pdf"
+      }
+    ],
+    "verification": "Source text or source listing checked. Evidence class applies to the summary.",
+    "demo": "tone/741"
+  },
+  {
+    "title": "852 Hz",
+    "text": "One of the nine values in the modern Solfeggio tradition. Practitioners assign spiritual or emotional meanings to this sequence. One cycle takes about 1.17 milliseconds.",
+    "kind": "Frequency guide · modern practitioner tradition",
+    "sources": [
+      {
+        "author": "Talk About Light, practitioner course, Solfeggio Frequencies",
+        "date": "undated",
+        "url": "https://www.talkaboutlight.com/wp-content/uploads/securepdfs/2022/03/Solfeggio-Frequencies_SG1.pdf"
+      }
+    ],
+    "verification": "Source text or source listing checked. Evidence class applies to the summary.",
+    "demo": "tone/852"
+  },
+  {
+    "title": "963 Hz",
+    "text": "One of the nine values in the modern Solfeggio tradition. Practitioners assign spiritual or emotional meanings to this sequence. One cycle takes about 1.04 milliseconds.",
+    "kind": "Frequency guide · modern practitioner tradition",
+    "sources": [
+      {
+        "author": "Talk About Light, practitioner course, Solfeggio Frequencies",
+        "date": "undated",
+        "url": "https://www.talkaboutlight.com/wp-content/uploads/securepdfs/2022/03/Solfeggio-Frequencies_SG1.pdf"
+      }
+    ],
+    "verification": "Source text or source listing checked. Evidence class applies to the summary.",
+    "demo": "tone/963"
+  },
+  {
+    "title": "User-defined frequency",
+    "text": "Choose a carrier between 20 and 2,500 Hz for this edition. For a stereo pair, the beat field sets the difference added to the right ear. For the modulated carrier, the same control sets the number of swells per second. Begin at a low volume.",
+    "kind": "Listening demonstration",
+    "sources": [
+      {
+        "author": "OpenStax, Physics, chapter 14",
+        "date": "2020",
+        "url": "https://openstax.org/books/physics/pages/14-4-sound-interference-and-resonance"
+      },
+      {
+        "author": "Ingendoh, Posny & Heine, PLOS ONE",
+        "date": "2023",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37205669/"
+      }
+    ],
+    "verification": "Source text or source listing checked. Evidence class applies to the summary.",
+    "demo": "tone/412"
+  }
+]
