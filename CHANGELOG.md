@@ -1,3 +1,9 @@
+# Content addition · review
+
+- Added 37 recordings, including Glacier Bay humpback and orca, fire and shelter recordings, and a separate rolling-thunder sound. Kept the old thunder ID and recording.
+- Appended 36 curated mixes and 11 lessons without replacing existing content. Preserved the playback engine, interface and browser storage key.
+- Added new recordings and preset data to the existing offline download.
+
 # Version history
 
 ## 0.1.0 — December 4, 2026

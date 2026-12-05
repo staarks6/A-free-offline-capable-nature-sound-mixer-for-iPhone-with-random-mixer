@@ -2,12 +2,12 @@ import {Mix,generated,renderTrack} from './engine.js';
 const $=s=>document.querySelector(s),page=$('#page'),player=$('#media');
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const getJSON=async f=>{const r=await fetch(f);if(!r.ok)throw Error('Unable to load '+f);return r.json()};
-const [assets,lessons]=await Promise.all([getJSON('catalog.json'),getJSON('research.json')]);
+const [assets,lessons,addedPresets]=await Promise.all([getJSON('catalog.json'),getJSON('research.json'),getJSON('presets-added.json')]);
 const photos=assets.filter(a=>a.type==='photo'),sounds=assets.filter(a=>a.type==='recording').concat(generated);
 const variantCredit=id=>{const a=assets.find(a=>a.id===id+'2');return a?' · Alternate: '+esc(a.creator)+' · <a href="'+esc(a.url)+'" target="_blank" rel="noopener">'+esc(a.license)+'</a>':''};
 const sound=id=>sounds.find(a=>a.id===id),image=id=>photos.find(a=>a.id===id)||photos[0];
 const groups=['All landscapes',...new Set(photos.map(a=>a.category))];
-const calls=['wolf','coyote','owl','loon','loon2','geese','bowl','thunder'];
+const calls=['wolf','coyote','owl','loon','loon2','geese','bowl','thunder',...sounds.filter(a=>a.pattern==='random').map(a=>a.id)];
 const channel=(id='tone',volume=.3,on=true)=>({id,volume,on,mode:calls.includes(id)?'random':'continuous',hz:id==='binaural'?100:412,beat:4,minutes:0,fade:true});
 const presets=[
  ['Northern Minnesota Summer Night','lakeview',['cricket','peepers','lake','loon'],'Lakes'],
@@ -19,8 +19,8 @@ const presets=[
  ['Spring Awakening','forest',['peepers','birds','rain','creek'],'Forest'],
  ['Boundary Waters Midnight','north',['lake','owl','loon','wind'],'Night sky'],
  ['Living River','forest',['river','birds','wind'],'Forest']
-].filter(p=>sound(p[2][0]));
-const make=p=>{const channels=p[2].filter(id=>sound(id)).map((id,i)=>channel(id,[.52,.36,.29,.22][i]));while(channels.length<6)channels.push(channel('tone',.16,false));return {name:p[0],channels,master:.6,sleep:0,visual:p[3],interval:30,darkness:24,visualTimer:0,pan:false,wake:false}};
+].concat(addedPresets).filter(p=>sound(p[2][0]));
+const make=p=>{const channels=p[2].filter(id=>sound(id)).map((id,i)=>channel(id,p[4]?.[i]??[.52,.36,.29,.22][i]));while(channels.length<6)channels.push(channel('tone',.16,false));return {name:p[0],channels,master:.6,sleep:0,visual:p[3],interval:30,darkness:24,visualTimer:0,pan:false,wake:false}};
 const key=new URL('.',location.href).pathname+'resonance-foundation-1';let saved={},state=make(presets[0]),activeId='',ctx,mix,stopTimer,url,job=0;
 try{const d=JSON.parse(localStorage.getItem(key)||'null');if(d?.state?.channels?.length===6&&d.state.channels.every(c=>sound(c.id))){state=d.state;saved=d.saved||{};activeId=d.activeId||''}}catch{}
 function persist(){try{localStorage.setItem(key,JSON.stringify({state,saved,activeId}))}catch{status('Local save unavailable')}}

@@ -7,7 +7,7 @@ root = pathlib.Path(__file__).resolve().parent
 version = sys.argv[1]
 if not re.fullmatch(r'[A-Za-z0-9.-]+', version):
     raise SystemExit('Use a version made of letters, digits, periods or hyphens.')
-files = ['index.html','engine.js','app.js','style.css','manifest.webmanifest','icon-192.png','icon-512.png','catalog.json','research.json','offline.json','LICENSES.md']
+files = ['index.html','engine.js','app.js','style.css','manifest.webmanifest','icon-192.png','icon-512.png','catalog.json','research.json','presets-added.json','offline.json','LICENSES.md']
 files += [a['file'] for a in json.loads((root/'catalog.json').read_text())]
 for file in files:
     if file != 'offline.json' and not (root/file).is_file():

@@ -648,5 +648,167 @@
     ],
     "verification": "Source text or source listing checked. Evidence class applies to the summary.",
     "demo": "tone/412"
+  },
+  {
+    "title": "Where the sand settles",
+    "category": "Sacred Geometry and Cymatics",
+    "kind": "Repeatable physical demonstration",
+    "text": "Sprinkle dry sand on a vibrating plate and sweep the driving frequency. Near a resonant mode the moving regions toss grains away. Grains collect along relatively still lines called nodes. An image records the motion of a particular plate with particular supports. A change of thickness, shape or clamping can rearrange the lines. A photograph of a pattern alone cannot identify the driving frequency.",
+    "sources": [
+      {
+        "author": "Oberlin College physics demonstration",
+        "date": "undated",
+        "url": "https://www2.oberlin.edu/physics/catalog/demonstrations/waves/chladni.html"
+      }
+    ],
+    "verification": "Original source or attributed transcript checked; research limitations stated in summary."
+  },
+  {
+    "title": "Reading a pattern as sacred geometry",
+    "category": "Sacred Geometry and Cymatics",
+    "kind": "Physical observation and interpretive practice",
+    "text": "A repeated symmetric figure can be a focus for contemplation. To examine a claim about its origin, record the material, plate dimensions, support and excitation point. To describe a personal practice, record the meaning the participant assigns to the shape. These are different observations with different ways of checking them. The gold journey in Earthsong is an original decorative pattern.",
+    "sources": [
+      {
+        "author": "Idaho State University, Chladni Plates",
+        "date": "undated",
+        "url": "https://www.isu.edu/physics/outreach/physics-class-demos/oscillation-and-wave-demonstrations/chladni-plates/"
+      }
+    ],
+    "verification": "Original source or attributed transcript checked; research limitations stated in summary."
+  },
+  {
+    "title": "Tesla’s reciprocating engine",
+    "category": "History of Sound and Tuning",
+    "kind": "Primary historical document",
+    "text": "Nikola Tesla’s 1894 patent describes a piston acted on by a pressurized fluid and a restoring spring. Its repeated mechanical motion illustrates how an oscillator can maintain a period. Look at the diagram and identify the moving mass and restoring element. The document describes an engineering device. Claims about effects on consciousness require evidence from another experiment.",
+    "sources": [
+      {
+        "author": "Nikola Tesla, US 514169",
+        "date": "1894-02-06",
+        "url": "https://patents.google.com/patent/US514169A/en"
+      }
+    ],
+    "verification": "Original source or attributed transcript checked; research limitations stated in summary."
+  },
+  {
+    "title": "What an intention adds to a listening practice",
+    "category": "Alternative Research and Theories",
+    "kind": "Practitioner account",
+    "text": "Jonathan Goldman describes holding an intention while making a sound. In his account two practitioners can assign different tones to the same chakra. He treats the intention of the person making the sound as part of the practice. His writing is a primary source for his viewpoint. It supplies neither a calibrated dose nor a controlled comparison. A listener can try a short hum and describe what they attended to.",
+    "sources": [
+      {
+        "author": "Jonathan Goldman, Beyond Healing Sounds",
+        "date": "2004",
+        "url": "https://www.healingsounds.com/beyond-healing-sounds/"
+      }
+    ],
+    "verification": "Original source or attributed transcript checked; research limitations stated in summary."
+  },
+  {
+    "title": "The voice in OM chanting",
+    "category": "Singing Bowls and Traditional Sound Practices",
+    "kind": "Traditional practice and pilot research",
+    "text": "When someone chants OM, breath, vocal folds, the shape of the mouth and the transition into a hum all contribute to the experience. An Earthsong drone sustains a fundamental and upper partials. It gives an example of timbre while omitting the breathing, words and ritual of chanting. A small imaging study compared chanting tasks. Its findings about activity during the task cannot prescribe a carrier pitch for passive listening.",
+    "sources": [
+      {
+        "author": "B. G. Kalyani and colleagues",
+        "date": "2011",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21654968/"
+      }
+    ],
+    "verification": "Original source or attributed transcript checked; research limitations stated in summary.",
+    "demo": "drone/136.1"
+  },
+  {
+    "title": "Listening to a struck bowl",
+    "category": "Singing Bowls and Traditional Sound Practices",
+    "kind": "Instrument listening and observational research",
+    "text": "Listen first for the strike, then for the ringing partials as they decay at different rates. Leave silence for the tail. In a pre/post group meditation study, participants reported changes in tension and mood. The shared setting, rest, expectations and instruments were experienced together. The design could not isolate the effect of one bowl or one pitch. An intermittent bowl over quiet water lets you choose your own spacing.",
+    "sources": [
+      {
+        "author": "T. Goldsby and colleagues",
+        "date": "2016 online",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27694559/"
+      }
+    ],
+    "verification": "Original source or attributed transcript checked; research limitations stated in summary."
+  },
+  {
+    "title": "Pyramid chambers and a flute • November 1997",
+    "category": "Art Bell Archives",
+    "kind": "Broadcast testimony, transcript locator",
+    "text": "At 00:42:19 on the indexed November 11 recording, Boris Said describes the notes as an F-sharp chord. At 00:42:34 he begins an account of interviewing flute maker Ward Stroud in Oregon. The acoustic comparison and the proposed ceremonial connection are the guest’s interpretation. Establishing either pitch precisely would require recordings, reference tuning and spectra. A modern interview alone cannot establish ancient builders’ intent. Archive times may differ between edits.",
+    "sources": [
+      {
+        "author": "Art Bell with Boris Said and Tom Danley; third-party indexed transcript",
+        "date": "1997-11-11",
+        "url": "https://fight.fudgie.org/search/show/ab/episode/19971111_Tue",
+        "timestamp": "00:42:19–00:43:00"
+      }
+    ],
+    "verification": "Original source or attributed transcript checked; research limitations stated in summary."
+  },
+  {
+    "title": "Who hosted the 528 Hz broadcasts?",
+    "category": "Art Bell Archives",
+    "kind": "Official program record and guest claims",
+    "text": "Rob Simone hosted Leonard Horowitz on February 13, 2011. The program lists a segment on suppression of 528 Hz. A dated program listing establishes who discussed the idea. It provides no independent proof of a coordinated suppression campaign. Compare the earlier October 19, 2010 program, hosted by George Noory, which also lists a segment about frequencies and 528 hertz. Attribute these accounts to the named guests and hosts.",
+    "sources": [
+      {
+        "author": "Coast to Coast AM, The Power of 528 Hz",
+        "date": "2011-02-13",
+        "url": "https://www.coasttocoastam.com/show/2011-02-13-show/"
+      },
+      {
+        "author": "Coast to Coast AM, Alternative Health & Healing",
+        "date": "2010-10-19",
+        "url": "https://www.coasttocoastam.com/show/2010-10-19-show/"
+      }
+    ],
+    "verification": "Original source or attributed transcript checked; research limitations stated in summary."
+  },
+  {
+    "title": "Five minutes of 528 Hz music",
+    "category": "Alternative Research and Theories",
+    "kind": "Exploratory human study",
+    "text": "Akimoto and colleagues compared two music conditions and measured physiological and subjective responses to five minutes of listening. Nine participants make this an exploratory result. The stimulus was a musical performance with many frequencies present. A five-minute experiment gives no optimal duration for a pure sine wave and no evidence that the mixer repairs DNA.",
+    "sources": [
+      {
+        "author": "Akimoto and colleagues, Health",
+        "date": "2018",
+        "url": "https://doi.org/10.4236/health.2018.109088"
+      }
+    ],
+    "verification": "Original source or attributed transcript checked; research limitations stated in summary.",
+    "demo": "tone/528"
+  },
+  {
+    "title": "What the hydrophone hears",
+    "category": "Science of Resonance",
+    "kind": "Field recording and acoustic ecology",
+    "text": "An underwater microphone measures pressure fluctuations in water. A listener can bring up the bed of underwater rain, then add a humpback feeding call. A feeding call is a specific animal behavior. Whale song, isolated social calls and echolocation clicks have different structures. In the Glacier Bay examples the National Park Service identifies the type of sound and provides a transcript. Try hearing the call on its own before placing it at intervals.",
+    "sources": [
+      {
+        "author": "National Park Service, Glacier Bay",
+        "date": "collection",
+        "url": "https://www.nps.gov/glba/learn/nature/soundclips.htm"
+      }
+    ],
+    "verification": "Original source or attributed transcript checked; research limitations stated in summary."
+  },
+  {
+    "title": "Separate pitch, level and time",
+    "category": "Listening Practices and Safety",
+    "kind": "Public health listening guidance",
+    "text": "Start quietly with a single channel, then add others. Turn the sound down or take a break if it feels uncomfortable. A changing mix can become loud even when every slider looks modest. Hearing exposure depends on the level at the ear and how long you listen. Two phones at the same percentage can produce different levels. Persistent ringing or difficulty understanding speech warrants a hearing assessment. For overnight ambience, choose a level low enough for important alarms to remain audible.",
+    "sources": [
+      {
+        "author": "World Health Organization, Safe listening",
+        "date": "online edition",
+        "url": "https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening/"
+      }
+    ],
+    "verification": "Original source or attributed transcript checked; research limitations stated in summary."
   }
 ]
