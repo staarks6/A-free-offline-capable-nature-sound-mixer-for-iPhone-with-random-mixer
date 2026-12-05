@@ -1,5 +1,5 @@
 // Changing this build stamp makes the browser check the new asset list.
-const BUILD='0.1.0-r1';
+const BUILD='0.1.0-pathfix1';
 const scope=self.registration.scope;
 const cacheName=scope+'resonance-'+BUILD;
 self.addEventListener('install',event=>event.waitUntil((async()=>{
