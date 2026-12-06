@@ -1,3 +1,7 @@
+# Bell recordings
+
+- Added three independently mixable, credited recordings: a deep bronze temple bell, wind chimes and distant church bells. They default to occasional playback and are included in the offline collection. Existing mixes are unchanged.
+
 # Pure tone default
 
 - Newly selected pure sine tones start at 528 Hz. Existing saved mixes and other generators retain their values.

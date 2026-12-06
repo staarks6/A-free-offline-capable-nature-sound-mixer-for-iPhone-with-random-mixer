@@ -1,5 +1,5 @@
 {
-  "version": "0.1.2-tone528",
+  "version": "0.1.3-bells",
   "files": [
     "index.html",
     "engine.js",
@@ -78,6 +78,9 @@
     "assets/geyser.mp3",
     "assets/bison.mp3",
     "assets/hornowl.mp3",
-    "assets/farstorm.mp3"
+    "assets/farstorm.mp3",
+    "assets/deep-bronze-bell.mp3",
+    "assets/wind-chimes.mp3",
+    "assets/distant-church-bells.mp3"
   ]
 }
