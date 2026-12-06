@@ -1,3 +1,7 @@
+# Pure tone default
+
+- Newly selected pure sine tones start at 528 Hz. Existing saved mixes and other generators retain their values.
+
 # Content addition · review
 
 - Added 37 recordings, including Glacier Bay humpback and orca, fire and shelter recordings, and a separate rolling-thunder sound. Kept the old thunder ID and recording.

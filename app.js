@@ -8,7 +8,8 @@ const variantCredit=id=>{const a=assets.find(a=>a.id===id+'2');return a?' · Alt
 const sound=id=>sounds.find(a=>a.id===id),image=id=>photos.find(a=>a.id===id)||photos[0];
 const groups=['All landscapes',...new Set(photos.map(a=>a.category))];
 const calls=['wolf','coyote','owl','loon','loon2','geese','bowl','thunder',...sounds.filter(a=>a.pattern==='random').map(a=>a.id)];
-const channel=(id='tone',volume=.3,on=true)=>({id,volume,on,mode:calls.includes(id)?'random':'continuous',hz:id==='binaural'?100:412,beat:4,minutes:0,fade:true});
+const DEFAULT_TONE_HZ=528;
+const channel=(id='tone',volume=.3,on=true)=>({id,volume,on,mode:calls.includes(id)?'random':'continuous',hz:id==='binaural'?100:id==='tone'?DEFAULT_TONE_HZ:412,beat:4,minutes:0,fade:true});
 const presets=[
  ['Northern Minnesota Summer Night','lakeview',['cricket','peepers','lake','loon'],'Lakes'],
  ['The Last Migration','winter',['geese','lake','wind'],'Lakes'],
@@ -58,7 +59,7 @@ async function offline(){const el=$('#offline');if(!el)return;try{if(!workerRead
 function assign(id,i){const a=channel(id,.34);state.channels[i]=a;persist();if(mix)mix.set(i,a).catch(e=>status(e.message));location.hash='mixer';draw()}
 document.addEventListener('input',e=>{const lane=e.target.closest('[data-lane]');if(lane&&e.target.dataset.field==='volume'){const i=+lane.dataset.lane,v=+e.target.value/100;state.channels[i].volume=v;mix?.volume(i,v);lane.querySelector('output').textContent=Math.round(v*100)+'%';persist()}});
 document.addEventListener('change',e=>{const t=e.target,l=t.closest('[data-lane]'),f=t.dataset.field,p=t.dataset.pref;if(!f&&!p)return;if(t.type==='number'&&(!t.value||!t.validity.valid)){draw();return}const val=t.type==='checkbox'?t.checked:['number','range'].includes(t.type)?+t.value:t.value;
- if(l&&f&&f!=='volume'){const i=+l.dataset.lane;const c=state.channels[i];c[f]=val;if(f==='id'){c.mode=calls.includes(val)?'random':'continuous';if(val==='binaural')c.hz=100}if(mix)mix.set(i,c).catch(e=>status(e.message));persist();draw()}
+ if(l&&f&&f!=='volume'){const i=+l.dataset.lane;const c=state.channels[i];c[f]=val;if(f==='id'){c.mode=calls.includes(val)?'random':'continuous';if(val==='binaural')c.hz=100;if(val==='tone')c.hz=DEFAULT_TONE_HZ}if(mix)mix.set(i,c).catch(e=>status(e.message));persist();draw()}
  if(p){state[p]=val;if(p==='sleep'&&mix)stop();persist();draw()}});
 document.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset,act=d.action||'';
  if(d.preset!==undefined)selectPreset(make(presets[+d.preset]));
