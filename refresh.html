@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Refresh EarthSong</title>
+<style>body{margin:0;background:#0c201e;color:#f2faf6;font:1.05rem/1.5 system-ui,sans-serif}main{max-width:28rem;padding:2rem;margin:auto}button,a{display:inline-block;font:inherit;padding:.6rem .85rem;border-radius:.45rem}button{border:0;background:#bcecd9;color:#102620}a{color:#bcecd9}a[hidden]{display:none}p{margin-block:1rem}</style></head>
+<body><main><h1>Refresh EarthSong</h1><p>Keep this tab open while the app checks for the latest version. Your saved presets stay on this device.</p><p id="status" role="status">Checking for an update…</p><button id="retry" hidden>Check again</button><a id="open" href="./#sounds" hidden>Open updated sounds</a><noscript>Enable JavaScript in Safari to check for updates.</noscript></main>
+<script>
+const status=document.getElementById('status'),retry=document.getElementById('retry'),openApp=document.getElementById('open');
+let busy=false;
+navigator.serviceWorker?.addEventListener('message',e=>{
+ if(busy&&e.data?.kind==='earthsong-update')status.textContent='Preparing offline files: '+e.data.done+' of '+e.data.total+'.';
+});
+async function check(){
+ if(busy)return;
+ busy=true;retry.hidden=true;openApp.hidden=true;status.textContent='Checking for an update…';
+ try{
+  if(!navigator.serviceWorker)throw Error('Use a regular Safari tab while online.');
+  const latest=await fetch('./offline.json?refresh='+Date.now(),{cache:'no-store'});
+  if(!latest.ok)throw Error('The update check is unavailable. Stay online and try again.');
+  const target=(await latest.json()).version;
+  const reg=await navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'});
+  await reg.update();
+  const deadline=Date.now()+120000;
+  while(Date.now()<deadline){
+   if(navigator.serviceWorker.controller){
+    const response=await fetch('./offline.json');
+    if(response.ok&&(await response.json()).version===target&&!reg.installing&&!reg.waiting){
+     status.textContent='EarthSong is up to date. Your saved presets are unchanged.';
+     openApp.hidden=false;return;
+    }
+   }
+   await new Promise(resolve=>setTimeout(resolve,900));
+  }
+  throw Error('The update hasn’t finished. Stay online and try again.');
+ }catch(e){status.textContent=e.message||'Could not check for updates. Stay online and try again.';retry.hidden=false}
+ finally{busy=false}
+}
+retry.onclick=check; check();
+</script></body></html>
